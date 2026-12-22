@@ -1,0 +1,8 @@
+Quantidade total de estudantes: 5
+Media geral dos estudantes: 6.90
+Maior media: 8.50 (matricula 2026001)
+Menor media: 4.50 (matricula 2026003)
+Aprovados: 3
+Em recuperacao: 1
+Reprovados: 1
+Percentual de aprovacao: 60.00%

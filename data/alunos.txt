@@ -1,0 +1,50 @@
+
+Aluno: 1
+Matricula: 1001
+Nome: Alice
+Curso: BSI
+Idade: 18
+Nota 1: 8.00
+Nota 2: 7.00
+Media: 7.50
+Situacao: Aprovado
+
+Aluno: 2
+Matricula: 2026001
+Nome: Ana Souza
+Curso: BSI
+Idade: 20
+Nota 1: 8.00
+Nota 2: 9.00
+Media: 8.50
+Situacao: Aprovado
+
+Aluno: 3
+Matricula: 2026003
+Nome: Carla Mendes
+Curso: Engenharia
+Idade: 19
+Nota 1: 4.00
+Nota 2: 5.00
+Media: 4.50
+Situacao: Reprovado
+
+Aluno: 4
+Matricula: 2026004
+Nome: Diego Alves
+Curso: BSI
+Idade: 21
+Nota 1: 7.00
+Nota 2: 9.00
+Media: 8.00
+Situacao: Aprovado
+
+Aluno: 5
+Matricula: 2026005
+Nome: Elisa Costa 
+Curso: Engenharia
+Idade: 23
+Nota 1: 6.00
+Nota 2: 6.00
+Media: 6.00
+Situacao: Recuperacao
